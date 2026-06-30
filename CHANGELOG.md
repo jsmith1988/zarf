@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.81.0](https://github.com/zarf-dev/zarf/compare/v0.80.0...v0.81.0) (2026-06-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* **verification:** behavior updates for verification logic ([#5011](https://github.com/zarf-dev/zarf/issues/5011))
+
+### Features
+
+* direct docker daemon pull ([#5001](https://github.com/zarf-dev/zarf/issues/5001)) ([97c2388](https://github.com/zarf-dev/zarf/commit/97c238802c403ab976c9ed33406797a03c108ee8))
+* group verify flags in CLI help text ([#5008](https://github.com/zarf-dev/zarf/issues/5008)) ([20c32e8](https://github.com/zarf-dev/zarf/commit/20c32e82f3c18d757e8efb0d016e5ab0dbd36d51))
+* **lint:** warn on images without a domain and archive images without .internal ([#4983](https://github.com/zarf-dev/zarf/issues/4983)) ([ed73631](https://github.com/zarf-dev/zarf/commit/ed7363194313dbeeef18cc086c031b0b13be1815))
+* **verification:** behavior updates for verification logic ([#5011](https://github.com/zarf-dev/zarf/issues/5011)) ([5f3a0a9](https://github.com/zarf-dev/zarf/commit/5f3a0a970ac7102bfd3bb0f4f291de92f8aad5e6))
+
 ## [0.80.0](https://github.com/zarf-dev/zarf/compare/v0.79.0...v0.80.0) (2026-06-25)
 
 
